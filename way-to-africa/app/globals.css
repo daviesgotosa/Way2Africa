@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand colours */
+  --primary: #dca02b;
+  --secondary: #4b2200;
+  --tertiary: #c0430b;
+
+  /* Black variations */
+  --black-90: #161004;
+
+  /* White variations */
+  --white-90: #fbf5e9;
+
+  --background: var(--white-90);
+  --foreground: var(--black-90);
+
+  --font-montserrat: "Montserrat";
+  --font-open-sans: "Open Sans";
+  --font-playfair-display: "Playfair Display";
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-tertiary: var(--tertiary);
+  --color-black-90: var(--black-90);
+  --color-white-90: var(--white-90);
+  --font-sans: var(--font-open-sans);
+  --font-heading: var(--font-montserrat);
+  --font-display: var(--font-playfair-display);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-open-sans), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+nav,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-montserrat), sans-serif;
+}
+
+em,
+i {
+  font-family: var(--font-playfair-display), serif;
+}
