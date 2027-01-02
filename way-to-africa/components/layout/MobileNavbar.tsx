@@ -25,7 +25,7 @@ export function MobileNavbar({ items, action }: MobileNavbarProps) {
         aria-expanded={isOpen}
         aria-controls="mobile-navigation"
         onClick={() => setIsOpen((open) => !open)}
-        className="flex h-12 items-center justify-center gap-2 px-3 font-heading text-base font-semibold text-secondary"
+        className="flex h-12 items-center justify-center gap-2 px-3 font-heading text-base font-semibold text-white"
       >
         <span>{isOpen ? "Close" : "Menu"}</span>
         {isOpen ? (

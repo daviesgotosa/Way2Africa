@@ -15,7 +15,7 @@
   --background: var(--white-90);
   --foreground: var(--black-90);
 
-  --font-montserrat: "Montserrat";
+  --font-poppins: "Poppins";
   --font-open-sans: "Open Sans";
   --font-playfair-display: "Playfair Display";
 }
@@ -29,7 +29,7 @@
   --color-black-90: var(--black-90);
   --color-white-90: var(--white-90);
   --font-sans: var(--font-open-sans);
-  --font-heading: var(--font-montserrat);
+  --font-heading: var(--font-poppins);
   --font-display: var(--font-playfair-display);
 }
 
@@ -50,7 +50,7 @@ button,
 input,
 select,
 textarea {
-  font-family: var(--font-montserrat), sans-serif;
+  font-family: var(--font-poppins), sans-serif;
 }
 
 em,

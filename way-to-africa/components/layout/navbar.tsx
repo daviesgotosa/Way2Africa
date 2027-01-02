@@ -18,7 +18,7 @@ const tripAction: NavItem = {
 
 export default function Navbar() {
   return (
-    <header className="relative z-50 bg-background">
+    <header className="absolute inset-x-0 top-0 z-50 bg-transparent">
       <Container className="relative flex flex-wrap items-center gap-6 py-5">
         <a href="#" aria-label="Way2Africa home" className="shrink-0">
           <Image
@@ -37,7 +37,7 @@ export default function Navbar() {
               <li key={item.href}>
                 <a
                   href={item.href}
-                  className="font-heading text-xs font-semibold tracking-wide text-secondary transition-colors hover:text-tertiary"
+                  className="font-heading text-xs font-semibold tracking-wide text-white transition-colors hover:text-primary"
                 >
                   {item.label}
                 </a>
